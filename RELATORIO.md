@@ -1,21 +1,22 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-11-28 22:30 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-11-28 22:35 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $728.23** (-27.18% vs $1000)
+**Valor da carteira: $726.14** (-27.39% vs $1000)
 
-Caixa: $695.41 · Posições abertas: 1
+Caixa: $726.14 · Posições abertas: 0
 
-Trades fechados: 92 · Ganhadores: 23 (25%)
+Trades fechados: 93 · Ganhadores: 23 (25%)
 
-P&L realizado: $-267.99 · Média por trade: -6.7%
+P&L realizado: $-273.86 · Média por trade: -6.8%
 
-Ganho médio: +11.8% · Perda média: -12.9% · Profit factor: 0.30 (acima de 1 = ganha dinheiro)
+Ganho médio: +11.8% · Perda média: -12.9% · Profit factor: 0.29 (acima de 1 = ganha dinheiro)
 
-Saídas: stop protegido: 17, trailing stop: 15, stop loss: 48, estagnado: 10, take profit: 2
+Saídas: stop protegido: 17, trailing stop: 15, stop loss: 49, estagnado: 10, take profit: 2
 
 ## Últimos 10 trades
 
+- 2026-11-28T22:35:22 · MoonBoy · -16.0% · stop loss
 - 2026-11-28T10:00:54 · FIONA · -1.0% · stop protegido
 - 2026-11-26T23:30:42 · FLOAT · +0.7% · stop protegido
 - 2026-11-25T03:30:40 · JIMMY · +19.6% · trailing stop
@@ -25,8 +26,4 @@ Saídas: stop protegido: 17, trailing stop: 15, stop loss: 48, estagnado: 10, ta
 - 2026-11-23T22:40:29 · FIONA · -15.0% · stop loss
 - 2026-11-23T17:35:28 · UCASH · -21.7% · stop loss
 - 2026-11-23T12:05:24 · NOHR · -19.5% · stop loss
-- 2026-11-23T03:00:54 · FLOAT · -14.9% · stop loss
 
-## Posições abertas
-
-- MoonBoy -8.9% (custo $36.60, stop -12%)
