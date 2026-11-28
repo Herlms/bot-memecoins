@@ -1,10 +1,10 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-11-28 21:05 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-11-28 21:10 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $732.01** (-26.80% vs $1000)
+**Valor da carteira: $731.45** (-26.86% vs $1000)
 
-Caixa: $732.01 · Posições abertas: 0
+Caixa: $695.41 · Posições abertas: 1
 
 Trades fechados: 92 · Ganhadores: 23 (25%)
 
@@ -27,3 +27,6 @@ Saídas: stop protegido: 17, trailing stop: 15, stop loss: 48, estagnado: 10, ta
 - 2026-11-23T12:05:24 · NOHR · -19.5% · stop loss
 - 2026-11-23T03:00:54 · FLOAT · -14.9% · stop loss
 
+## Posições abertas
+
+- MoonBoy +0.0% (custo $36.60, stop -12%)
