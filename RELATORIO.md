@@ -1,8 +1,8 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-01 01:45 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-01 01:50 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $725.58** (-27.44% vs $1000)
+**Valor da carteira: $726.17** (-27.38% vs $1000)
 
 Caixa: $689.83 · Posições abertas: 1
 
@@ -29,4 +29,4 @@ Saídas: stop protegido: 17, trailing stop: 15, stop loss: 49, estagnado: 10, ta
 
 ## Posições abertas
 
-- GROKTIMUS +0.0% (custo $36.31, stop -12%)
+- GROKTIMUS +1.6% (custo $36.31, stop -12%)
