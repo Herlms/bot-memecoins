@@ -11338,3 +11338,6 @@
 [2026-12-01 01:45:33] COMPRA GROKTIMUS | $36.31 a $0.00196
 [2026-12-01 01:45:33] Procura (SOL ok (1h +0.1%, 24h +1.5%)): 82 tokens, 1 passaram. Rejeições: liquidez baixa: 60, FDV fora: 7, idade fora: 6, liquidez fina p/ o FDV: 4 | Carteira $725.58
 [2026-12-01 01:50:30] Procura (SOL ok (1h -0.1%, 24h +0.9%)): 81 tokens, 0 passaram. Rejeições: liquidez baixa: 60, FDV fora: 7, idade fora: 6, liquidez fina p/ o FDV: 4 | Carteira $726.17
+[2026-12-01 01:55:24] 3 perdas seguidas — pausa de 6h.
+[2026-12-01 01:55:24] VENDA GROKTIMUS | stop loss | P&L $-6.49 (-17.9%)
+[2026-12-01 01:55:24] Sem novas compras: pausa após perdas seguidas (6.0h restantes).
