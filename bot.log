@@ -11826,3 +11826,4 @@
 [2026-12-02 17:00:59] Procura (SOL ok (1h +0.5%, 24h -1.0%)): 79 tokens, 0 passaram. Rejeições: liquidez baixa: 56, FDV fora: 9, idade fora: 8, liquidez fina p/ o FDV: 3 | Carteira $719.65
 [2026-12-02 17:05:41] Erro de rede: <urlopen error _ssl.c:1063: The handshake operation timed out>
 [2026-12-02 17:05:45] Procura (SOL ok (1h +0.3%, 24h -1.3%)): 78 tokens, 0 passaram. Rejeições: liquidez baixa: 55, FDV fora: 9, idade fora: 8, liquidez fina p/ o FDV: 3 | Carteira $719.65
+[2026-12-02 17:10:38] Procura (SOL ok (1h -0.1%, 24h -1.6%)): 79 tokens, 0 passaram. Rejeições: liquidez baixa: 56, FDV fora: 9, idade fora: 8, liquidez fina p/ o FDV: 3 | Carteira $719.65
