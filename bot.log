@@ -11854,3 +11854,7 @@
 [2026-12-02 19:15:33] Procura (SOL ok (1h +0.6%, 24h -1.7%)): 89 tokens, 0 passaram. Rejeições: liquidez baixa: 67, idade fora: 9, FDV fora: 7, liquidez fina p/ o FDV: 3 | Carteira $719.65
 [2026-12-02 19:20:36] Procura (SOL ok (1h +0.4%, 24h -1.9%)): 89 tokens, 0 passaram. Rejeições: liquidez baixa: 66, idade fora: 9, FDV fora: 8, liquidez fina p/ o FDV: 3 | Carteira $719.65
 [2026-12-02 19:25:27] Procura (SOL ok (1h +0.7%, 24h -1.6%)): 89 tokens, 0 passaram. Rejeições: liquidez baixa: 66, idade fora: 9, FDV fora: 8, liquidez fina p/ o FDV: 3 | Carteira $719.65
+[2026-12-02 19:30:46] Erro HTTP 404 em https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1
+[2026-12-02 19:30:49] Erro HTTP 404 em https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1
+[2026-12-02 19:30:52] Erro HTTP 404 em https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1
+[2026-12-02 19:30:56] Procura (SOL ok (1h +0.9%, 24h -1.5%)): 78 tokens, 0 passaram. Rejeições: liquidez baixa: 65, FDV fora: 5, idade fora: 4, volume baixo: 2 | Carteira $719.65
