@@ -13641,3 +13641,6 @@
 [2026-12-08 20:25:25] Procura (SOL ok (1h -0.4%, 24h +0.8%)): 85 tokens, 0 passaram. Rejeições: liquidez baixa: 56, FDV fora: 10, idade fora: 8, volume baixo: 6 | Carteira $719.65
 [2026-12-08 20:30:42] Procura (SOL ok (1h -0.3%, 24h +1.1%)): 86 tokens, 0 passaram. Rejeições: liquidez baixa: 58, FDV fora: 9, idade fora: 8, volume baixo: 6 | Carteira $719.65
 [2026-12-08 20:35:24] Procura (SOL ok (1h -0.2%, 24h +1.1%)): 88 tokens, 0 passaram. Rejeições: liquidez baixa: 59, FDV fora: 10, idade fora: 8, volume baixo: 6 | Carteira $719.65
+[2026-12-08 20:40:43] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRD
+[2026-12-08 20:41:01] Erro de rede: The read operation timed out
+[2026-12-08 20:41:15] Procura (SOL ok (1h -0.7%, 24h +0.7%)): 88 tokens, 0 passaram. Rejeições: liquidez baixa: 59, FDV fora: 11, idade fora: 7, volume baixo: 6 | Carteira $719.65
