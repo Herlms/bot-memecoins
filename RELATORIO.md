@@ -1,21 +1,22 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-09 15:10 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-09 15:15 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $726.00** (-27.40% vs $1000)
+**Valor da carteira: $724.52** (-27.55% vs $1000)
 
-Caixa: $683.67 · Posições abertas: 1
+Caixa: $724.52 · Posições abertas: 0
 
-Trades fechados: 94 · Ganhadores: 23 (24%)
+Trades fechados: 95 · Ganhadores: 24 (25%)
 
-P&L realizado: $-280.35 · Média por trade: -6.9%
+P&L realizado: $-275.48 · Média por trade: -6.7%
 
-Ganho médio: +11.8% · Perda média: -13.0% · Profit factor: 0.29 (acima de 1 = ganha dinheiro)
+Ganho médio: +11.8% · Perda média: -13.0% · Profit factor: 0.30 (acima de 1 = ganha dinheiro)
 
-Saídas: stop protegido: 17, trailing stop: 15, stop loss: 50, estagnado: 10, take profit: 2
+Saídas: stop protegido: 17, trailing stop: 16, stop loss: 50, estagnado: 10, take profit: 2
 
 ## Últimos 10 trades
 
+- 2026-12-09T15:15:31 · OPCAT · +13.5% · trailing stop
 - 2026-12-01T01:55:24 · GROKTIMUS · -17.9% · stop loss
 - 2026-11-28T22:35:22 · MoonBoy · -16.0% · stop loss
 - 2026-11-28T10:00:54 · FIONA · -1.0% · stop protegido
@@ -25,8 +26,4 @@ Saídas: stop protegido: 17, trailing stop: 15, stop loss: 50, estagnado: 10, ta
 - 2026-11-24T15:50:33 · FLOAT · -16.1% · stop loss
 - 2026-11-24T15:20:35 · JOB · -7.0% · estagnado
 - 2026-11-23T22:40:29 · FIONA · -15.0% · stop loss
-- 2026-11-23T17:35:28 · UCASH · -21.7% · stop loss
 
-## Posições abertas
-
-- OPCAT +19.5% (custo $35.98, stop +4%)
