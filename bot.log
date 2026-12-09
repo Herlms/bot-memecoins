@@ -13846,3 +13846,6 @@
 [2026-12-09 11:55:24] Procura (SOL ok (1h +0.4%, 24h +0.9%)): 78 tokens, 0 passaram. Rejeições: liquidez baixa: 53, FDV fora: 7, idade fora: 6, volume baixo: 5 | Carteira $717.36
 [2026-12-09 12:00:55] Procura (SOL ok (1h +0.1%, 24h +0.8%)): 79 tokens, 0 passaram. Rejeições: liquidez baixa: 54, FDV fora: 7, idade fora: 6, volume baixo: 5 | Carteira $717.45
 [2026-12-09 12:05:24] Procura (SOL ok (1h +0.2%, 24h +1.0%)): 77 tokens, 0 passaram. Rejeições: liquidez baixa: 55, idade fora: 7, volume baixo: 5, FDV fora: 5 | Carteira $717.82
+[2026-12-09 12:10:37] Limite de pedidos atingido, a esperar 20s...
+[2026-12-09 12:10:57] Limite de pedidos atingido, a esperar 20s...
+[2026-12-09 12:11:17] Procura (SOL ok (1h +0.3%, 24h +0.7%)): 78 tokens, 0 passaram. Rejeições: liquidez baixa: 54, FDV fora: 7, idade fora: 6, volume baixo: 5 | Carteira $717.51
