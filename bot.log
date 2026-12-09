@@ -13984,3 +13984,16 @@
 [2026-12-09 20:41:02] Erro de rede: The read operation timed out
 [2026-12-09 20:41:21] Erro de rede: The read operation timed out
 [2026-12-09 20:41:24] Sem novas compras: sem dados da SOL.
+[2026-12-09 20:45:52] Erro de rede: The read operation timed out
+[2026-12-09 20:46:10] Erro de rede: The read operation timed out
+[2026-12-09 20:46:28] Erro de rede: The read operation timed out
+[2026-12-09 20:46:42] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8
+[2026-12-09 20:46:54] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8
+[2026-12-09 20:47:12] Erro de rede: The read operation timed out
+[2026-12-09 20:47:25] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/CASHx9KJUStyftLFWGvEVf59SGeG9sh5Ffc
+[2026-12-09 20:47:43] Erro de rede: The read operation timed out
+[2026-12-09 20:47:57] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/CASHx9KJUStyftLFWGvEVf59SGeG9sh5Ffc
+[2026-12-09 20:48:13] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SB
+[2026-12-09 20:48:26] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SB
+[2026-12-09 20:48:44] Erro de rede: The read operation timed out
+[2026-12-09 20:48:47] Procura (SOL ok (1h -0.2%, 24h +1.7%)): 0 tokens, 0 passaram. Rejeições: - | Carteira $724.52
