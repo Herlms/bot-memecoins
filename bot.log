@@ -14036,3 +14036,11 @@
 [2026-12-09 21:03:39] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/F5FKx32VRZQZvJkqpsEoQVeHEj3pmUnXkWu
 [2026-12-09 21:03:52] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/F5FKx32VRZQZvJkqpsEoQVeHEj3pmUnXkWu
 [2026-12-09 21:03:55] Procura (SOL ok (1h +0.0%, 24h +1.9%)): 0 tokens, 0 passaram. Rejeições: - | Carteira $724.52
+[2026-12-09 21:05:39] Erro de rede: The read operation timed out
+[2026-12-09 21:05:57] Erro de rede: The read operation timed out
+[2026-12-09 21:06:15] Erro de rede: The read operation timed out
+[2026-12-09 21:06:30] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8
+[2026-12-09 21:06:54] Erro de rede: The read operation timed out
+[2026-12-09 21:07:10] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2U
+[2026-12-09 21:07:23] Erro HTTP 500 em https://api.dexscreener.com/tokens/v1/solana/Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2U
+[2026-12-09 21:07:35] Procura (SOL ok (1h +0.0%, 24h +1.9%)): 48 tokens, 0 passaram. Rejeições: liquidez baixa: 30, idade fora: 7, FDV fora: 5, liquidez fina p/ o FDV: 3 | Carteira $724.52
