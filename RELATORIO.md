@@ -1,8 +1,8 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-09 15:00 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-09 15:05 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $729.68** (-27.03% vs $1000)
+**Valor da carteira: $727.81** (-27.22% vs $1000)
 
 Caixa: $683.67 · Posições abertas: 1
 
@@ -29,4 +29,4 @@ Saídas: stop protegido: 17, trailing stop: 15, stop loss: 50, estagnado: 10, ta
 
 ## Posições abertas
 
-- OPCAT +29.8% (custo $35.98, stop +4%)
+- OPCAT +24.6% (custo $35.98, stop +4%)
