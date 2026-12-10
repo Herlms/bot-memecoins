@@ -1,21 +1,7 @@
 {
   "versao": 2,
-  "caixa": 688.2924510986428,
-  "posicoes": {
-    "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": {
-      "simbolo": "OPCAT",
-      "url": "https://dexscreener.com/solana/gjtpwasqphwqgcacqg5v4whfuwxxswld47gij5qqvehr",
-      "qtd": 27806.61645242003,
-      "custo": 36.22591847887593,
-      "preco_entrada": 0.001283,
-      "preco_atual": 0.00114,
-      "preco_max": 0.001289,
-      "stop": -12.0,
-      "liq_entrada": 106447.77,
-      "entrada_ts": 1796900124.36066,
-      "falhas": 0
-    }
-  },
+  "caixa": 718.6046744388179,
+  "posicoes": {},
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1156,6 +1142,18 @@
       "horas": 4.42,
       "motivo": "trailing stop",
       "url": "https://dexscreener.com/solana/gjtpwasqphwqgcacqg5v4whfuwxxswld47gij5qqvehr"
+    },
+    {
+      "data_saida": "2026-12-10T11:50:29",
+      "simbolo": "OPCAT",
+      "token": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "custo_usd": 36.23,
+      "recebido_usd": 30.31,
+      "pnl_usd": -5.91,
+      "pnl_pct": -16.32,
+      "horas": 0.92,
+      "motivo": "stop loss",
+      "url": "https://dexscreener.com/solana/gjtpwasqphwqgcacqg5v4whfuwxxswld47gij5qqvehr"
     }
   ],
   "ultimo_trade": {
@@ -1258,8 +1256,8 @@
   },
   "dia": "2026-12-10",
   "valor_inicio_dia": 724.5183695775187,
-  "pnl_dia": 0.0,
-  "perdas_seguidas": 0,
+  "pnl_dia": -5.913695138700806,
+  "perdas_seguidas": 1,
   "pausa_ate": 1796111724.237922,
   "inicio": "2026-10-23T21:40:26"
 }
