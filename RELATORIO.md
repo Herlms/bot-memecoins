@@ -1,10 +1,10 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-10 10:50 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-10 10:55 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $724.52** (-27.55% vs $1000)
+**Valor da carteira: $723.97** (-27.60% vs $1000)
 
-Caixa: $724.52 · Posições abertas: 0
+Caixa: $688.29 · Posições abertas: 1
 
 Trades fechados: 95 · Ganhadores: 24 (25%)
 
@@ -27,3 +27,6 @@ Saídas: stop protegido: 17, trailing stop: 16, stop loss: 50, estagnado: 10, ta
 - 2026-11-24T15:20:35 · JOB · -7.0% · estagnado
 - 2026-11-23T22:40:29 · FIONA · -15.0% · stop loss
 
+## Posições abertas
+
+- OPCAT +0.0% (custo $36.23, stop -12%)

@@ -1,7 +1,21 @@
 {
   "versao": 2,
-  "caixa": 724.5183695775187,
-  "posicoes": {},
+  "caixa": 688.2924510986428,
+  "posicoes": {
+    "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": {
+      "simbolo": "OPCAT",
+      "url": "https://dexscreener.com/solana/gjtpwasqphwqgcacqg5v4whfuwxxswld47gij5qqvehr",
+      "qtd": 27806.61645242003,
+      "custo": 36.22591847887593,
+      "preco_entrada": 0.001283,
+      "preco_atual": 0.001283,
+      "preco_max": 0.001283,
+      "stop": -12.0,
+      "liq_entrada": 106447.77,
+      "entrada_ts": 1796900124.36066,
+      "falhas": 0
+    }
+  },
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1191,7 +1205,7 @@
     "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1795570828.8259692,
     "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795900232.1732981,
     "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796089533.6476836,
-    "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796813430.255151
+    "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796900124.3606615
   },
   "ultimo_simbolo": {
     "dope": 1793787630.6478314,
@@ -1240,7 +1254,7 @@
     "jimmy": 1795570828.8259702,
     "moonboy": 1795900232.1732988,
     "groktimus": 1796089533.6476839,
-    "opcat": 1796813430.2551513
+    "opcat": 1796900124.3606622
   },
   "dia": "2026-12-10",
   "valor_inicio_dia": 724.5183695775187,
