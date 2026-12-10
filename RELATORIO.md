@@ -1,21 +1,22 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-10 12:45 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-10 12:50 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $722.55** (-27.74% vs $1000)
+**Valor da carteira: $715.68** (-28.43% vs $1000)
 
-Caixa: $682.67 · Posições abertas: 1
+Caixa: $715.68 · Posições abertas: 0
 
-Trades fechados: 96 · Ganhadores: 24 (25%)
+Trades fechados: 97 · Ganhadores: 24 (25%)
 
-P&L realizado: $-281.39 · Média por trade: -6.8%
+P&L realizado: $-284.32 · Média por trade: -6.8%
 
-Ganho médio: +11.8% · Perda média: -13.0% · Profit factor: 0.30 (acima de 1 = ganha dinheiro)
+Ganho médio: +11.8% · Perda média: -13.0% · Profit factor: 0.29 (acima de 1 = ganha dinheiro)
 
-Saídas: stop protegido: 17, trailing stop: 16, stop loss: 51, estagnado: 10, take profit: 2
+Saídas: stop protegido: 18, trailing stop: 16, stop loss: 51, estagnado: 10, take profit: 2
 
 ## Últimos 10 trades
 
+- 2026-12-10T12:50:29 · TWO · -8.2% · stop protegido
 - 2026-12-10T11:50:29 · OPCAT · -16.3% · stop loss
 - 2026-12-09T15:15:31 · OPCAT · +13.5% · trailing stop
 - 2026-12-01T01:55:24 · GROKTIMUS · -17.9% · stop loss
@@ -25,8 +26,4 @@ Saídas: stop protegido: 17, trailing stop: 16, stop loss: 51, estagnado: 10, ta
 - 2026-11-25T03:30:40 · JIMMY · +19.6% · trailing stop
 - 2026-11-24T17:35:25 · NOHR · -1.0% · estagnado
 - 2026-11-24T15:50:33 · FLOAT · -16.1% · stop loss
-- 2026-11-24T15:20:35 · JOB · -7.0% · estagnado
 
-## Posições abertas
-
-- TWO +12.7% (custo $35.93, stop +4%)
