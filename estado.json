@@ -1,21 +1,7 @@
 {
   "versao": 2,
-  "caixa": 673.8810047108047,
-  "posicoes": {
-    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
-      "simbolo": "TWO",
-      "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-      "qtd": 15636.14462080695,
-      "custo": 35.467421300568674,
-      "preco_entrada": 0.002234,
-      "preco_atual": 0.001996,
-      "preco_max": 0.002234,
-      "stop": -12.0,
-      "liq_entrada": 128710.16,
-      "entrada_ts": 1797202850.4673321,
-      "falhas": 0
-    }
-  },
+  "caixa": 703.3998692869307,
+  "posicoes": {},
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1192,6 +1178,18 @@
       "horas": 0.83,
       "motivo": "stop loss",
       "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo"
+    },
+    {
+      "data_saida": "2026-12-13T23:30:39",
+      "simbolo": "TWO",
+      "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "custo_usd": 35.47,
+      "recebido_usd": 29.52,
+      "pnl_usd": -5.95,
+      "pnl_pct": -16.77,
+      "horas": 0.5,
+      "motivo": "stop loss",
+      "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo"
     }
   ],
   "ultimo_trade": {
@@ -1296,8 +1294,8 @@
   },
   "dia": "2026-12-13",
   "valor_inicio_dia": 709.3484260113735,
-  "pnl_dia": 0.0,
-  "perdas_seguidas": 0,
+  "pnl_dia": -5.948556724442803,
+  "perdas_seguidas": 1,
   "pausa_ate": 1797104725.7646356,
   "inicio": "2026-10-23T21:40:26"
 }

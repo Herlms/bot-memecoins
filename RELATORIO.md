@@ -1,21 +1,22 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-13 23:25 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-13 23:30 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $705.09** (-29.49% vs $1000)
+**Valor da carteira: $703.40** (-29.66% vs $1000)
 
-Caixa: $673.88 · Posições abertas: 1
+Caixa: $703.40 · Posições abertas: 0
 
-Trades fechados: 98 · Ganhadores: 24 (24%)
+Trades fechados: 99 · Ganhadores: 24 (24%)
 
-P&L realizado: $-290.65 · Média por trade: -6.9%
+P&L realizado: $-296.60 · Média por trade: -7.0%
 
-Ganho médio: +11.8% · Perda média: -13.0% · Profit factor: 0.29 (acima de 1 = ganha dinheiro)
+Ganho médio: +11.8% · Perda média: -13.1% · Profit factor: 0.29 (acima de 1 = ganha dinheiro)
 
-Saídas: stop protegido: 18, trailing stop: 16, stop loss: 52, estagnado: 10, take profit: 2
+Saídas: stop protegido: 18, trailing stop: 16, stop loss: 53, estagnado: 10, take profit: 2
 
 ## Últimos 10 trades
 
+- 2026-12-13T23:30:39 · TWO · -16.8% · stop loss
 - 2026-12-12T13:45:25 · TWO · -17.7% · stop loss
 - 2026-12-10T12:50:29 · TWO · -8.2% · stop protegido
 - 2026-12-10T11:50:29 · OPCAT · -16.3% · stop loss
@@ -25,8 +26,4 @@ Saídas: stop protegido: 18, trailing stop: 16, stop loss: 52, estagnado: 10, ta
 - 2026-11-28T10:00:54 · FIONA · -1.0% · stop protegido
 - 2026-11-26T23:30:42 · FLOAT · +0.7% · stop protegido
 - 2026-11-25T03:30:40 · JIMMY · +19.6% · trailing stop
-- 2026-11-24T17:35:25 · NOHR · -1.0% · estagnado
 
-## Posições abertas
-
-- TWO -10.7% (custo $35.47, stop -12%)
