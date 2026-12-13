@@ -1,7 +1,21 @@
 {
   "versao": 2,
-  "caixa": 709.3484260113735,
-  "posicoes": {},
+  "caixa": 673.8810047108047,
+  "posicoes": {
+    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
+      "simbolo": "TWO",
+      "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
+      "qtd": 15636.14462080695,
+      "custo": 35.467421300568674,
+      "preco_entrada": 0.002234,
+      "preco_atual": 0.002234,
+      "preco_max": 0.002234,
+      "stop": -12.0,
+      "liq_entrada": 128710.16,
+      "entrada_ts": 1797202850.4673321,
+      "falhas": 0
+    }
+  },
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1228,7 +1242,7 @@
     "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795900232.1732981,
     "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796089533.6476836,
     "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796900124.3606615,
-    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797080120.8092282
+    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797202850.4673338
   },
   "ultimo_simbolo": {
     "dope": 1793787630.6478314,
@@ -1278,7 +1292,7 @@
     "moonboy": 1795900232.1732988,
     "groktimus": 1796089533.6476839,
     "opcat": 1796900124.3606622,
-    "two": 1797080120.8092296
+    "two": 1797202850.467335
   },
   "dia": "2026-12-13",
   "valor_inicio_dia": 709.3484260113735,
