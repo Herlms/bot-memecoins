@@ -1,7 +1,21 @@
 {
   "versao": 2,
-  "caixa": 705.494758851191,
-  "posicoes": {},
+  "caixa": 670.2200209086315,
+  "posicoes": {
+    "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": {
+      "simbolo": "BROK",
+      "url": "https://dexscreener.com/solana/2hazasb63kgthf2bvhomxosugwk8mvkdwudvxgnllkq4",
+      "qtd": 25321.090772854914,
+      "custo": 35.27473794255955,
+      "preco_entrada": 0.001372,
+      "preco_atual": 0.001372,
+      "preco_max": 0.001372,
+      "stop": -12.0,
+      "liq_entrada": 117580.36,
+      "entrada_ts": 1797325522.4639313,
+      "falhas": 0
+    }
+  },
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1265,7 +1279,7 @@
     "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796089533.6476836,
     "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796900124.3606615,
     "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797308429.241051,
-    "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797216626.4977796
+    "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797325522.463933
   },
   "ultimo_simbolo": {
     "dope": 1793787630.6478314,
@@ -1316,7 +1330,7 @@
     "groktimus": 1796089533.6476839,
     "opcat": 1796900124.3606622,
     "two": 1797308429.2410517,
-    "brok": 1797216626.49778
+    "brok": 1797325522.4639337
   },
   "dia": "2026-12-15",
   "valor_inicio_dia": 697.3418924911189,

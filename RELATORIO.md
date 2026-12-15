@@ -1,10 +1,10 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-15 09:00 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-15 09:05 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $705.49** (-29.45% vs $1000)
+**Valor da carteira: $704.96** (-29.50% vs $1000)
 
-Caixa: $705.49 · Posições abertas: 0
+Caixa: $670.22 · Posições abertas: 1
 
 Trades fechados: 101 · Ganhadores: 25 (25%)
 
@@ -27,3 +27,6 @@ Saídas: stop protegido: 18, trailing stop: 17, stop loss: 54, estagnado: 10, ta
 - 2026-11-28T22:35:22 · MoonBoy · -16.0% · stop loss
 - 2026-11-28T10:00:54 · FIONA · -1.0% · stop protegido
 
+## Posições abertas
+
+- BROK +0.0% (custo $35.27, stop -12%)
