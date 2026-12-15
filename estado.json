@@ -8,9 +8,9 @@
       "qtd": 10812.84418041037,
       "custo": 34.867094624555946,
       "preco_entrada": 0.003176,
-      "preco_atual": 0.003499,
-      "preco_max": 0.003547,
-      "stop": -12.0,
+      "preco_atual": 0.003724,
+      "preco_max": 0.003724,
+      "stop": 4.0,
       "liq_entrada": 154500.08,
       "entrada_ts": 1797308429.2410495,
       "falhas": 0
