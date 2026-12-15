@@ -15784,3 +15784,5 @@
 [2026-12-15 13:05:22] Procura (SOL ok (1h +0.8%, 24h -1.4%)): 82 tokens, 0 passaram. Rejeições: liquidez baixa: 57, idade fora: 7, FDV fora: 7, volume baixo: 6 | Carteira $745.24
 [2026-12-15 13:10:27] Procura (SOL ok (1h +0.6%, 24h -1.5%)): 83 tokens, 0 passaram. Rejeições: liquidez baixa: 58, idade fora: 7, FDV fora: 7, volume baixo: 6 | Carteira $745.24
 [2026-12-15 13:15:37] Procura (SOL ok (1h +0.9%, 24h -1.5%)): 83 tokens, 0 passaram. Rejeições: liquidez baixa: 58, idade fora: 7, FDV fora: 7, volume baixo: 6 | Carteira $745.24
+[2026-12-15 13:20:43] Erro de rede: The read operation timed out
+[2026-12-15 13:20:48] Procura (SOL ok (1h +1.0%, 24h -1.6%)): 83 tokens, 0 passaram. Rejeições: liquidez baixa: 58, idade fora: 7, FDV fora: 7, volume baixo: 6 | Carteira $745.24
