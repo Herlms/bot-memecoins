@@ -1,8 +1,8 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-16 09:50 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-16 09:55 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $742.00** (-25.80% vs $1000)
+**Valor da carteira: $742.35** (-25.77% vs $1000)
 
 Caixa: $707.98 · Posições abertas: 1
 
@@ -29,4 +29,4 @@ Saídas: stop protegido: 18, trailing stop: 17, stop loss: 54, estagnado: 10, ta
 
 ## Posições abertas
 
-- TWO -7.3% (custo $37.26, stop -12%)
+- TWO -6.4% (custo $37.26, stop -12%)
