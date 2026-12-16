@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "caixa": 670.821307433689,
+  "caixa": 701.0695411402504,
   "posicoes": {
     "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
       "simbolo": "TWO",
@@ -8,24 +8,11 @@
       "qtd": 8765.524184760174,
       "custo": 37.26200738553698,
       "preco_entrada": 0.004187,
-      "preco_atual": 0.004222,
+      "preco_atual": 0.004224,
       "preco_max": 0.004307,
       "stop": -12.0,
       "liq_entrada": 183933.53,
       "entrada_ts": 1797400854.005575,
-      "falhas": 0
-    },
-    "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": {
-      "simbolo": "BROK",
-      "url": "https://dexscreener.com/solana/2hazasb63kgthf2bvhomxosugwk8mvkdwudvxgnllkq4",
-      "qtd": 9728.39682083624,
-      "custo": 37.156832891513794,
-      "preco_entrada": 0.003762,
-      "preco_atual": 0.003482,
-      "preco_max": 0.003892,
-      "stop": -12.0,
-      "liq_entrada": 198881.85,
-      "entrada_ts": 1797416135.6319857,
       "falhas": 0
     }
   },
@@ -1253,6 +1240,18 @@
       "horas": 2.75,
       "motivo": "take profit",
       "url": "https://dexscreener.com/solana/2hazasb63kgthf2bvhomxosugwk8mvkdwudvxgnllkq4"
+    },
+    {
+      "data_saida": "2026-12-16T11:20:28",
+      "simbolo": "BROK",
+      "token": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+      "custo_usd": 37.16,
+      "recebido_usd": 30.25,
+      "pnl_usd": -6.91,
+      "pnl_pct": -18.59,
+      "horas": 1.08,
+      "motivo": "stop loss",
+      "url": "https://dexscreener.com/solana/2hazasb63kgthf2bvhomxosugwk8mvkdwudvxgnllkq4"
     }
   ],
   "ultimo_trade": {
@@ -1359,8 +1358,8 @@
   },
   "dia": "2026-12-16",
   "valor_inicio_dia": 745.2401477107397,
-  "pnl_dia": 0.0,
-  "perdas_seguidas": 0,
+  "pnl_dia": -6.908599184952315,
+  "perdas_seguidas": 1,
   "pausa_ate": 1797104725.7646356,
   "inicio": "2026-10-23T21:40:26"
 }

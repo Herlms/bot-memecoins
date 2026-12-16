@@ -101,3 +101,4 @@ data_saida,simbolo,token,custo_usd,recebido_usd,pnl_usd,pnl_pct,horas,motivo,url
 2026-12-14T03:30:45,BROK,2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH,35.17,29.11,-6.06,-17.22,0.67,stop loss,https://dexscreener.com/solana/2hazasb63kgthf2bvhomxosugwk8mvkdwudvxgnllkq4
 2026-12-15T08:35:21,TWO,7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump,34.87,43.02,8.15,23.38,4.25,trailing stop,https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo
 2026-12-15T11:50:27,BROK,2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH,35.27,75.02,39.75,112.67,2.75,take profit,https://dexscreener.com/solana/2hazasb63kgthf2bvhomxosugwk8mvkdwudvxgnllkq4
+2026-12-16T11:20:28,BROK,2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH,37.16,30.25,-6.91,-18.59,1.08,stop loss,https://dexscreener.com/solana/2hazasb63kgthf2bvhomxosugwk8mvkdwudvxgnllkq4
