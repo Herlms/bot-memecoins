@@ -1,7 +1,21 @@
 {
   "versao": 2,
-  "caixa": 732.4499775197552,
-  "posicoes": {},
+  "caixa": 695.8274786437674,
+  "posicoes": {
+    "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": {
+      "simbolo": "BROK",
+      "url": "https://dexscreener.com/solana/gzd1bgpx6h94aevu1o9tnizikxbxntjeax3vayxckqep",
+      "qtd": 32969.79952688907,
+      "custo": 36.62249887598776,
+      "preco_entrada": 0.001094,
+      "preco_atual": 0.001094,
+      "preco_max": 0.001094,
+      "stop": -12.0,
+      "liq_entrada": 135674.09,
+      "entrada_ts": 1797504335.7717586,
+      "falhas": 0
+    }
+  },
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1301,7 +1315,8 @@
     "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796089533.6476836,
     "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796900124.3606615,
     "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797400854.0055761,
-    "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797416135.631987
+    "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797416135.631987,
+    "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797504335.7717602
   },
   "ultimo_simbolo": {
     "dope": 1793787630.6478314,
@@ -1352,7 +1367,7 @@
     "groktimus": 1796089533.6476839,
     "opcat": 1796900124.3606622,
     "two": 1797400854.0055766,
-    "brok": 1797416135.631988
+    "brok": 1797504335.7717607
   },
   "dia": "2026-12-17",
   "valor_inicio_dia": 732.4499775197552,
