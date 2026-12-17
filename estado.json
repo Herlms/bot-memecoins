@@ -1,7 +1,21 @@
 {
   "versao": 2,
-  "caixa": 726.419419927233,
-  "posicoes": {},
+  "caixa": 690.0984489308713,
+  "posicoes": {
+    "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
+      "simbolo": "LAURA",
+      "url": "https://dexscreener.com/solana/8xak2nrsqhpvkpeagb8emmzzn9irq2qpcxdcqt8picfw",
+      "qtd": 28570.221231564214,
+      "custo": 36.320970996361645,
+      "preco_entrada": 0.001252,
+      "preco_atual": 0.001252,
+      "preco_max": 0.001252,
+      "stop": -12.0,
+      "liq_entrada": 110570.15,
+      "entrada_ts": 1797529828.6453683,
+      "falhas": 0
+    }
+  },
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1314,7 +1328,8 @@
     "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796900124.3606615,
     "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797400854.0055761,
     "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797416135.631987,
-    "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797504335.7717602
+    "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797504335.7717602,
+    "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797529828.6453698
   },
   "ultimo_simbolo": {
     "dope": 1793787630.6478314,
@@ -1365,7 +1380,8 @@
     "groktimus": 1796089533.6476839,
     "opcat": 1796900124.3606622,
     "two": 1797400854.0055766,
-    "brok": 1797504335.7717607
+    "brok": 1797504335.7717607,
+    "laura": 1797529828.6453705
   },
   "dia": "2026-12-17",
   "valor_inicio_dia": 732.4499775197552,
