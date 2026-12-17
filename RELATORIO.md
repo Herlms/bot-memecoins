@@ -1,21 +1,24 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-17 10:50 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-17 10:55 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $729.32** (-27.07% vs $1000)
+**Valor da carteira: $726.42** (-27.36% vs $1000)
 
-Caixa: $695.83 · Posições abertas: 1
+Caixa: $726.42 · Posições abertas: 0
 
-Trades fechados: 104 · Ganhadores: 26 (25%)
+⚠️ Sem novas compras: pausa após perdas seguidas (6.0h restantes).
 
-P&L realizado: $-267.55 · Média por trade: -5.9%
+Trades fechados: 105 · Ganhadores: 26 (25%)
 
-Ganho médio: +16.2% · Perda média: -13.2% · Profit factor: 0.38 (acima de 1 = ganha dinheiro)
+P&L realizado: $-273.58 · Média por trade: -6.0%
 
-Saídas: stop protegido: 18, trailing stop: 17, stop loss: 56, estagnado: 10, take profit: 3
+Ganho médio: +16.2% · Perda média: -13.3% · Profit factor: 0.38 (acima de 1 = ganha dinheiro)
+
+Saídas: stop protegido: 18, trailing stop: 17, stop loss: 57, estagnado: 10, take profit: 3
 
 ## Últimos 10 trades
 
+- 2026-12-17T10:55:24 · BROK · -16.5% · stop loss
 - 2026-12-16T12:50:27 · TWO · -15.8% · stop loss
 - 2026-12-16T11:20:28 · BROK · -18.6% · stop loss
 - 2026-12-15T11:50:27 · BROK · +112.7% · take profit
@@ -25,8 +28,4 @@ Saídas: stop protegido: 18, trailing stop: 17, stop loss: 56, estagnado: 10, ta
 - 2026-12-12T13:45:25 · TWO · -17.7% · stop loss
 - 2026-12-10T12:50:29 · TWO · -8.2% · stop protegido
 - 2026-12-10T11:50:29 · OPCAT · -16.3% · stop loss
-- 2026-12-09T15:15:31 · OPCAT · +13.5% · trailing stop
 
-## Posições abertas
-
-- BROK -7.1% (custo $36.62, stop -12%)

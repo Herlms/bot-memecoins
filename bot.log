@@ -16366,3 +16366,6 @@
 [2026-12-17 10:45:35] COMPRA BROK | $36.62 a $0.001094
 [2026-12-17 10:45:35] Procura (SOL ok (1h +0.6%, 24h +3.2%)): 87 tokens, 1 passaram. Rejeições: liquidez baixa: 61, FDV fora: 8, idade fora: 6, volume baixo: 5 | Carteira $731.90
 [2026-12-17 10:50:33] Procura (SOL ok (1h +0.5%, 24h +3.0%)): 87 tokens, 0 passaram. Rejeições: liquidez baixa: 61, idade fora: 7, FDV fora: 7, volume baixo: 5 | Carteira $729.32
+[2026-12-17 10:55:24] 3 perdas seguidas — pausa de 6h.
+[2026-12-17 10:55:24] VENDA BROK | stop loss | P&L $-6.03 (-16.5%)
+[2026-12-17 10:55:24] Sem novas compras: pausa após perdas seguidas (6.0h restantes).
