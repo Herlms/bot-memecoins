@@ -1,8 +1,8 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-17 18:00 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-17 18:05 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $725.38** (-27.46% vs $1000)
+**Valor da carteira: $728.84** (-27.12% vs $1000)
 
 Caixa: $690.10 · Posições abertas: 1
 
@@ -29,4 +29,4 @@ Saídas: stop protegido: 18, trailing stop: 17, stop loss: 57, estagnado: 10, ta
 
 ## Posições abertas
 
-- LAURA -1.4% (custo $36.32, stop -12%)
+- LAURA +8.3% (custo $36.32, stop -12%)
