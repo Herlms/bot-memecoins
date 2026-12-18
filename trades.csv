@@ -105,3 +105,4 @@ data_saida,simbolo,token,custo_usd,recebido_usd,pnl_usd,pnl_pct,horas,motivo,url
 2026-12-16T12:50:27,TWO,7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump,37.26,31.38,-5.88,-15.78,6.83,stop loss,https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo
 2026-12-17T10:55:24,BROK,AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump,36.62,30.59,-6.03,-16.47,0.16,stop loss,https://dexscreener.com/solana/gzd1bgpx6h94aevu1o9tnizikxbxntjeax3vayxckqep
 2026-12-17T18:50:29,LAURA,CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH,36.32,37.56,1.24,3.41,1.0,trailing stop,https://dexscreener.com/solana/8xak2nrsqhpvkpeagb8emmzzn9irq2qpcxdcqt8picfw
+2026-12-18T19:50:30,TWO,7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump,36.38,30.43,-5.95,-16.36,2.5,stop loss,https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo
