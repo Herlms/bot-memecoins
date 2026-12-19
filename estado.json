@@ -1,21 +1,7 @@
 {
   "versao": 2,
-  "caixa": 685.6194875762044,
-  "posicoes": {
-    "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
-      "simbolo": "LAURA",
-      "url": "https://dexscreener.com/solana/8xak2nrsqhpvkpeagb8emmzzn9irq2qpcxdcqt8picfw",
-      "qtd": 22226.018998895965,
-      "custo": 36.08523618822128,
-      "preco_entrada": 0.001599,
-      "preco_atual": 0.001647,
-      "preco_max": 0.001768,
-      "stop": -12.0,
-      "liq_entrada": 128096.39,
-      "entrada_ts": 1797647726.761159,
-      "falhas": 0
-    }
-  },
+  "caixa": 720.3989453405546,
+  "posicoes": {},
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1300,6 +1286,18 @@
       "horas": 2.5,
       "motivo": "stop loss",
       "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo"
+    },
+    {
+      "data_saida": "2026-12-19T10:40:32",
+      "simbolo": "LAURA",
+      "token": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+      "custo_usd": 36.09,
+      "recebido_usd": 34.78,
+      "pnl_usd": -1.31,
+      "pnl_pct": -3.62,
+      "horas": 8.08,
+      "motivo": "estagnado",
+      "url": "https://dexscreener.com/solana/8xak2nrsqhpvkpeagb8emmzzn9irq2qpcxdcqt8picfw"
     }
   ],
   "ultimo_trade": {
@@ -1409,8 +1407,8 @@
   },
   "dia": "2026-12-19",
   "valor_inicio_dia": 721.7047237644257,
-  "pnl_dia": 0.0,
-  "perdas_seguidas": 1,
+  "pnl_dia": -1.3057784238710042,
+  "perdas_seguidas": 2,
   "pausa_ate": 1797526524.7036283,
   "inicio": "2026-10-23T21:40:26"
 }
