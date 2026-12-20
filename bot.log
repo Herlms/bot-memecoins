@@ -17323,3 +17323,6 @@
 [2026-12-20 14:45:31] Sem novas compras: SOL a cair (1h -1.6%, 24h -0.5%).
 [2026-12-20 14:50:32] Sem novas compras: SOL a cair (1h -2.1%, 24h -0.6%).
 [2026-12-20 14:55:23] Sem novas compras: SOL a cair (1h -2.7%, 24h -1.1%).
+[2026-12-20 15:00:52] Limite de pedidos atingido, a esperar 20s...
+[2026-12-20 15:01:12] Limite de pedidos atingido, a esperar 20s...
+[2026-12-20 15:01:33] Procura (SOL ok (1h -0.4%, 24h -0.8%)): 82 tokens, 0 passaram. Rejeições: liquidez baixa: 54, FDV fora: 12, idade fora: 6, volume baixo: 6 | Carteira $720.40
