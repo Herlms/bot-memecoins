@@ -17452,3 +17452,4 @@
 [2026-12-21 00:50:34] Erro HTTP 404 em https://api.geckoterminal.com/api/v2/networks/solana/pools?sort=h24_volume_usd_d
 [2026-12-21 00:50:37] Erro HTTP 404 em https://api.geckoterminal.com/api/v2/networks/solana/pools?sort=h24_volume_usd_d
 [2026-12-21 00:50:40] Procura (SOL ok (1h -0.7%, 24h -2.1%)): 82 tokens, 0 passaram. Rejeições: liquidez baixa: 60, FDV fora: 6, idade fora: 6, volume baixo: 6 | Carteira $719.47
+[2026-12-21 00:55:25] Procura (SOL ok (1h -1.2%, 24h -2.2%)): 93 tokens, 0 passaram. Rejeições: liquidez baixa: 69, FDV fora: 7, idade fora: 6, volume baixo: 6 | Carteira $719.57
