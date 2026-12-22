@@ -1,21 +1,7 @@
 {
   "versao": 2,
-  "caixa": 684.5936354658267,
-  "posicoes": {
-    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
-      "simbolo": "SOLC",
-      "url": "https://dexscreener.com/solana/3eezxpgc5z3ezx1ymqmxyeko96hohke8dxpnqaq9qntc",
-      "qtd": 15970.104622204133,
-      "custo": 36.031243971885615,
-      "preco_entrada": 0.002222,
-      "preco_atual": 0.002152,
-      "preco_max": 0.002381,
-      "stop": -12.0,
-      "liq_entrada": 119947.7,
-      "entrada_ts": 1797902431.4211335,
-      "falhas": 0
-    }
-  },
+  "caixa": 714.8523449856795,
+  "posicoes": {},
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1324,6 +1310,18 @@
       "horas": 7.42,
       "motivo": "stop protegido",
       "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo"
+    },
+    {
+      "data_saida": "2026-12-22T02:05:26",
+      "simbolo": "SOLC",
+      "token": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "custo_usd": 36.03,
+      "recebido_usd": 30.26,
+      "pnl_usd": -5.77,
+      "pnl_pct": -16.02,
+      "horas": 0.75,
+      "motivo": "stop loss",
+      "url": "https://dexscreener.com/solana/3eezxpgc5z3ezx1ymqmxyeko96hohke8dxpnqaq9qntc"
     }
   ],
   "ultimo_trade": {
@@ -1435,8 +1433,8 @@
   },
   "dia": "2026-12-22",
   "valor_inicio_dia": 720.6248794377123,
-  "pnl_dia": 0.0,
-  "perdas_seguidas": 0,
+  "pnl_dia": -5.772534452032801,
+  "perdas_seguidas": 1,
   "pausa_ate": 1797526524.7036283,
   "inicio": "2026-10-23T21:40:26"
 }
