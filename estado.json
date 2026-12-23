@@ -1,7 +1,21 @@
 {
   "versao": 2,
-  "caixa": 716.0458426663213,
-  "posicoes": {},
+  "caixa": 680.2435505330052,
+  "posicoes": {
+    "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
+      "simbolo": "SKYNET",
+      "url": "https://dexscreener.com/solana/ewhjzam3t89x8d8wuj5wrp1tmw8cbfjuysf837ebd5wo",
+      "qtd": 6772.653319688492,
+      "custo": 35.802292133316065,
+      "preco_entrada": 0.005207,
+      "preco_atual": 0.005207,
+      "preco_max": 0.005207,
+      "stop": -12.0,
+      "liq_entrada": 232828.09,
+      "entrada_ts": 1798057234.10716,
+      "falhas": 0
+    }
+  },
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1400,7 +1414,8 @@
     "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797416135.631987,
     "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797504335.7717602,
     "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797647726.7611601,
-    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798003231.8356616
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798003231.8356616,
+    "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798057234.1071613
   },
   "ultimo_simbolo": {
     "dope": 1793787630.6478314,
@@ -1453,7 +1468,8 @@
     "two": 1798019432.1345556,
     "brok": 1797504335.7717607,
     "laura": 1797647726.7611616,
-    "solc": 1798003231.8356624
+    "solc": 1798003231.8356624,
+    "skynet": 1798057234.107162
   },
   "dia": "2026-12-23",
   "valor_inicio_dia": 714.8523449856795,
