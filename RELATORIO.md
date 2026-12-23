@@ -1,8 +1,8 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-23 09:30 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-23 09:35 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $714.99** (-28.50% vs $1000)
+**Valor da carteira: $714.97** (-28.50% vs $1000)
 
 Caixa: $679.11 · Posições abertas: 1
 
