@@ -1,21 +1,7 @@
 {
   "versao": 2,
-  "caixa": 680.2435505330052,
-  "posicoes": {
-    "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
-      "simbolo": "SKYNET",
-      "url": "https://dexscreener.com/solana/ewhjzam3t89x8d8wuj5wrp1tmw8cbfjuysf837ebd5wo",
-      "qtd": 6772.653319688492,
-      "custo": 35.802292133316065,
-      "preco_entrada": 0.005207,
-      "preco_atual": 0.004934,
-      "preco_max": 0.005277,
-      "stop": -12.0,
-      "liq_entrada": 232828.09,
-      "entrada_ts": 1798057234.10716,
-      "falhas": 0
-    }
-  },
+  "caixa": 702.0098887177556,
+  "posicoes": {},
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1360,6 +1346,18 @@
       "horas": 7.17,
       "motivo": "stop protegido",
       "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo"
+    },
+    {
+      "data_saida": "2026-12-23T22:05:26",
+      "simbolo": "SKYNET",
+      "token": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+      "custo_usd": 35.8,
+      "recebido_usd": 21.77,
+      "pnl_usd": -14.04,
+      "pnl_pct": -39.2,
+      "horas": 1.75,
+      "motivo": "stop loss",
+      "url": "https://dexscreener.com/solana/ewhjzam3t89x8d8wuj5wrp1tmw8cbfjuysf837ebd5wo"
     }
   ],
   "ultimo_trade": {
@@ -1473,8 +1471,8 @@
   },
   "dia": "2026-12-23",
   "valor_inicio_dia": 714.8523449856795,
-  "pnl_dia": 1.1934976806418405,
-  "perdas_seguidas": 1,
+  "pnl_dia": -12.842456267923811,
+  "perdas_seguidas": 2,
   "pausa_ate": 1797526524.7036283,
   "inicio": "2026-10-23T21:40:26"
 }
