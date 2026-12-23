@@ -1,8 +1,8 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-23 11:15 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-23 11:20 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $719.23** (-28.08% vs $1000)
+**Valor da carteira: $717.98** (-28.20% vs $1000)
 
 Caixa: $643.20 · Posições abertas: 2
 
@@ -29,5 +29,5 @@ Saídas: stop protegido: 19, trailing stop: 18, stop loss: 59, estagnado: 11, ta
 
 ## Posições abertas
 
-- SOLC +15.3% (custo $35.74, stop +4%)
-- TWO +0.3% (custo $35.91, stop -12%)
+- SOLC +10.8% (custo $35.74, stop +4%)
+- TWO +1.1% (custo $35.91, stop -12%)
