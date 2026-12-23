@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "caixa": 679.1097277363955,
+  "caixa": 643.1963123729536,
   "posicoes": {
     "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
       "simbolo": "SOLC",
@@ -8,11 +8,24 @@
       "qtd": 18844.359736498478,
       "custo": 35.742617249283974,
       "preco_entrada": 0.001868,
-      "preco_atual": 0.002053,
-      "preco_max": 0.002053,
+      "preco_atual": 0.002078,
+      "preco_max": 0.002078,
       "stop": -12.0,
       "liq_entrada": 118389.19,
       "entrada_ts": 1798003231.8356602,
+      "falhas": 0
+    },
+    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
+      "simbolo": "TWO",
+      "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
+      "qtd": 18241.773569114164,
+      "custo": 35.91341536344196,
+      "preco_entrada": 0.001939,
+      "preco_atual": 0.001939,
+      "preco_max": 0.001939,
+      "stop": -12.0,
+      "liq_entrada": 135985.34,
+      "entrada_ts": 1798019432.1345532,
       "falhas": 0
     }
   },
@@ -1386,7 +1399,7 @@
     "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795900232.1732981,
     "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796089533.6476836,
     "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796900124.3606615,
-    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797812132.2154727,
+    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798019432.1345546,
     "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797416135.631987,
     "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797504335.7717602,
     "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797647726.7611601,
@@ -1440,7 +1453,7 @@
     "moonboy": 1795900232.1732988,
     "groktimus": 1796089533.6476839,
     "opcat": 1796900124.3606622,
-    "two": 1797812132.2154734,
+    "two": 1798019432.1345556,
     "brok": 1797504335.7717607,
     "laura": 1797647726.7611616,
     "solc": 1798003231.8356624
