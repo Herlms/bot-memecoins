@@ -1,8 +1,8 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-23 21:55 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-23 22:00 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $711.98** (-28.80% vs $1000)
+**Valor da carteira: $713.66** (-28.63% vs $1000)
 
 Caixa: $680.24 · Posições abertas: 1
 
@@ -29,4 +29,4 @@ Saídas: stop protegido: 20, trailing stop: 19, stop loss: 59, estagnado: 11, ta
 
 ## Posições abertas
 
-- SKYNET -10.0% (custo $35.80, stop -12%)
+- SKYNET -5.2% (custo $35.80, stop -12%)
