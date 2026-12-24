@@ -1,21 +1,22 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-24 09:25 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-24 09:30 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $704.98** (-29.50% vs $1000)
+**Valor da carteira: $702.28** (-29.77% vs $1000)
 
-Caixa: $666.91 · Posições abertas: 1
+Caixa: $702.28 · Posições abertas: 0
 
-Trades fechados: 113 · Ganhadores: 29 (26%)
+Trades fechados: 114 · Ganhadores: 30 (26%)
 
-P&L realizado: $-297.99 · Média por trade: -6.2%
+P&L realizado: $-297.72 · Média por trade: -6.1%
 
-Ganho médio: +14.8% · Perda média: -13.4% · Profit factor: 0.36 (acima de 1 = ganha dinheiro)
+Ganho médio: +14.3% · Perda média: -13.4% · Profit factor: 0.36 (acima de 1 = ganha dinheiro)
 
-Saídas: stop protegido: 20, trailing stop: 19, stop loss: 60, estagnado: 11, take profit: 3
+Saídas: stop protegido: 21, trailing stop: 19, stop loss: 60, estagnado: 11, take profit: 3
 
 ## Últimos 10 trades
 
+- 2026-12-24T09:30:44 · SOLC · +0.8% · stop protegido
 - 2026-12-23T22:05:26 · SKYNET · -39.2% · stop loss
 - 2026-12-23T17:00:57 · TWO · -0.9% · stop protegido
 - 2026-12-23T11:45:31 · SOLC · +4.2% · trailing stop
@@ -25,8 +26,4 @@ Saídas: stop protegido: 20, trailing stop: 19, stop loss: 60, estagnado: 11, ta
 - 2026-12-18T19:50:30 · TWO · -16.4% · stop loss
 - 2026-12-17T18:50:29 · LAURA · +3.4% · trailing stop
 - 2026-12-17T10:55:24 · BROK · -16.5% · stop loss
-- 2026-12-16T12:50:27 · TWO · -15.8% · stop loss
 
-## Posições abertas
-
-- SOLC +10.1% (custo $35.10, stop +4%)
