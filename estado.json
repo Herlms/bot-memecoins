@@ -1,21 +1,7 @@
 {
   "versao": 2,
-  "caixa": 667.1686484760855,
-  "posicoes": {
-    "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
-      "simbolo": "Pilly",
-      "url": "https://dexscreener.com/solana/vyvcaus1vbxvnjvsrlgvz6uh2rs2iqjttztlqwkgz9d",
-      "qtd": 33608.63800594999,
-      "custo": 35.11413939347818,
-      "preco_entrada": 0.001029,
-      "preco_atual": 0.0009861,
-      "preco_max": 0.00108,
-      "stop": -12.0,
-      "liq_entrada": 128540.64,
-      "entrada_ts": 1798160454.121169,
-      "falhas": 0
-    }
-  },
+  "caixa": 696.5097537300375,
+  "posicoes": {},
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1384,6 +1370,18 @@
       "horas": 3.67,
       "motivo": "stop protegido",
       "url": "https://dexscreener.com/solana/3eezxpgc5z3ezx1ymqmxyeko96hohke8dxpnqaq9qntc"
+    },
+    {
+      "data_saida": "2026-12-25T04:05:26",
+      "simbolo": "Pilly",
+      "token": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+      "custo_usd": 35.11,
+      "recebido_usd": 29.34,
+      "pnl_usd": -5.77,
+      "pnl_pct": -16.44,
+      "horas": 3.08,
+      "motivo": "stop loss",
+      "url": "https://dexscreener.com/solana/vyvcaus1vbxvnjvsrlgvz6uh2rs2iqjttztlqwkgz9d"
     }
   ],
   "ultimo_trade": {
@@ -1499,8 +1497,8 @@
   },
   "dia": "2026-12-25",
   "valor_inicio_dia": 702.2827878695637,
-  "pnl_dia": 0.0,
-  "perdas_seguidas": 0,
+  "pnl_dia": -5.773034139526281,
+  "perdas_seguidas": 1,
   "pausa_ate": 1797526524.7036283,
   "inicio": "2026-10-23T21:40:26"
 }
