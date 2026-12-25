@@ -1,8 +1,8 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-25 01:10 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-25 01:15 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $701.15** (-29.89% vs $1000)
+**Valor da carteira: $700.88** (-29.91% vs $1000)
 
 Caixa: $667.17 · Posições abertas: 1
 
@@ -29,4 +29,4 @@ Saídas: stop protegido: 21, trailing stop: 19, stop loss: 60, estagnado: 11, ta
 
 ## Posições abertas
 
-- Pilly -1.7% (custo $35.11, stop -12%)
+- Pilly -2.5% (custo $35.11, stop -12%)
