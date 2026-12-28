@@ -1,8 +1,8 @@
 # Relatório da simulação — v2
 
-Atualizado: 2026-12-28 21:40 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2026-12-28 21:45 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $697.11** (-30.29% vs $1000)
+**Valor da carteira: $697.51** (-30.25% vs $1000)
 
 Caixa: $661.68 · Posições abertas: 1
 
@@ -29,4 +29,4 @@ Saídas: stop protegido: 21, trailing stop: 19, stop loss: 61, estagnado: 11, ta
 
 ## Posições abertas
 
-- MEOWZILLA +3.3% (custo $34.83, stop -12%)
+- MEOWZILLA +4.5% (custo $34.83, stop -12%)
