@@ -1,21 +1,7 @@
 {
   "versao": 2,
-  "caixa": 661.6842660435356,
-  "posicoes": {
-    "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": {
-      "simbolo": "MEOWZILLA",
-      "url": "https://dexscreener.com/solana/cx6rbzrxjmy7wuenxzyuq9stqdnafebr4ruampdrrlyf",
-      "qtd": 12850.443662224685,
-      "custo": 34.82548768650187,
-      "preco_entrada": 0.002669,
-      "preco_atual": 0.00243,
-      "preco_max": 0.002946,
-      "stop": -12.0,
-      "liq_entrada": 113240.86,
-      "entrada_ts": 1798491654.2136474,
-      "falhas": 0
-    }
-  },
+  "caixa": 691.0179304741083,
+  "posicoes": {},
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1396,6 +1382,18 @@
       "horas": 3.08,
       "motivo": "stop loss",
       "url": "https://dexscreener.com/solana/vyvcaus1vbxvnjvsrlgvz6uh2rs2iqjttztlqwkgz9d"
+    },
+    {
+      "data_saida": "2026-12-28T22:25:37",
+      "simbolo": "MEOWZILLA",
+      "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
+      "custo_usd": 34.83,
+      "recebido_usd": 29.33,
+      "pnl_usd": -5.49,
+      "pnl_pct": -15.77,
+      "horas": 1.41,
+      "motivo": "stop loss",
+      "url": "https://dexscreener.com/solana/cx6rbzrxjmy7wuenxzyuq9stqdnafebr4ruampdrrlyf"
     }
   ],
   "ultimo_trade": {
@@ -1513,8 +1511,8 @@
   },
   "dia": "2026-12-28",
   "valor_inicio_dia": 696.5097537300375,
-  "pnl_dia": 0.0,
-  "perdas_seguidas": 1,
+  "pnl_dia": -5.491823255929088,
+  "perdas_seguidas": 2,
   "pausa_ate": 1797526524.7036283,
   "inicio": "2026-10-23T21:40:26"
 }
