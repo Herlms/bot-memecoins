@@ -20206,3 +20206,5 @@
 [2026-12-30 00:35:25] Procura (SOL ok (1h +0.1%, 24h -0.7%)): 90 tokens, 0 passaram. Rejeições: liquidez baixa: 64, FDV fora: 12, volume baixo: 5, idade fora: 4 | Carteira $719.96
 [2026-12-30 00:40:32] Procura (SOL ok (1h +0.3%, 24h -0.8%)): 91 tokens, 0 passaram. Rejeições: liquidez baixa: 65, FDV fora: 12, idade fora: 5, volume baixo: 5 | Carteira $720.02
 [2026-12-30 00:45:34] Procura (SOL ok (1h +0.2%, 24h -0.6%)): 90 tokens, 0 passaram. Rejeições: liquidez baixa: 64, FDV fora: 12, idade fora: 5, volume baixo: 5 | Carteira $720.33
+[2026-12-30 00:50:45] VENDA SOLC | stop protegido | P&L $+0.10 (+0.3%)
+[2026-12-30 00:50:45] Procura (SOL ok (1h +0.3%, 24h -0.6%)): 90 tokens, 0 passaram. Rejeições: liquidez baixa: 64, FDV fora: 12, idade fora: 5, volume baixo: 5 | Carteira $715.75
