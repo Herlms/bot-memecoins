@@ -117,3 +117,4 @@ data_saida,simbolo,token,custo_usd,recebido_usd,pnl_usd,pnl_pct,horas,motivo,url
 2026-12-28T22:25:37,MEOWZILLA,7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump,34.83,29.33,-5.49,-15.77,1.41,stop loss,https://dexscreener.com/solana/cx6rbzrxjmy7wuenxzyuq9stqdnafebr4ruampdrrlyf
 2026-12-29T15:35:36,2027,8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump,34.55,59.18,24.63,71.29,1.83,take profit,https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn
 2026-12-30T00:50:45,SOLC,9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC,35.78,35.88,0.1,0.28,5.59,stop protegido,https://dexscreener.com/solana/3eezxpgc5z3ezx1ymqmxyeko96hohke8dxpnqaq9qntc
+2026-12-30T02:00:50,Max,6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh,35.79,30.28,-5.51,-15.39,0.59,stop loss,https://dexscreener.com/solana/3muadn4xzimwhbuj3ehebrzpukupampf14sk1zwzdjoj
