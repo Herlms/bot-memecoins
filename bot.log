@@ -20582,3 +20582,6 @@
 [2026-12-31 06:50:46] Procura (SOL ok (1h +0.0%, 24h +1.9%)): 81 tokens, 0 passaram. Rejeições: liquidez baixa: 59, idade fora: 8, volume baixo: 6, FDV fora: 6 | Carteira $708.99
 [2026-12-31 06:55:25] Procura (SOL ok (1h -0.2%, 24h +1.8%)): 81 tokens, 0 passaram. Rejeições: liquidez baixa: 59, idade fora: 8, volume baixo: 6, FDV fora: 6 | Carteira $707.91
 [2026-12-31 07:00:51] Procura (SOL ok (1h -0.5%, 24h +1.8%)): 81 tokens, 0 passaram. Rejeições: liquidez baixa: 59, idade fora: 8, volume baixo: 6, FDV fora: 6 | Carteira $705.57
+[2026-12-31 07:05:25] 3 perdas seguidas — pausa de 6h.
+[2026-12-31 07:05:25] VENDA AINN | stop protegido | P&L $-0.90 (-2.5%)
+[2026-12-31 07:05:25] Sem novas compras: pausa após perdas seguidas (6.0h restantes).
