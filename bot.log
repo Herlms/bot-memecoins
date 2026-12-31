@@ -20559,3 +20559,4 @@
 [2026-12-31 05:00:52] COMPRA SOLC | $35.46 a $0.001798
 [2026-12-31 05:00:52] Procura (SOL ok (1h +0.0%, 24h +3.6%)): 84 tokens, 1 passaram. Rejeições: liquidez baixa: 62, FDV fora: 7, idade fora: 6, volume baixo: 6 | Carteira $708.76
 [2026-12-31 05:05:26] Procura (SOL ok (1h +0.0%, 24h +3.4%)): 84 tokens, 0 passaram. Rejeições: liquidez baixa: 62, idade fora: 7, FDV fora: 7, volume baixo: 6 | Carteira $705.27
+[2026-12-31 05:10:33] Procura (SOL ok (1h +0.0%, 24h +2.9%)): 83 tokens, 0 passaram. Rejeições: liquidez baixa: 61, idade fora: 7, FDV fora: 7, volume baixo: 6 | Carteira $704.51
