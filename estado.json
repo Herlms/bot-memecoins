@@ -1,7 +1,21 @@
 {
   "versao": 2,
-  "caixa": 710.2405885609952,
-  "posicoes": {},
+  "caixa": 674.7285591329454,
+  "posicoes": {
+    "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
+      "simbolo": "AINN",
+      "url": "https://dexscreener.com/solana/8hqmhw8ragq9dfkqgjvr7qtr9wgaug5mazyw3963phl8",
+      "qtd": 22504.811295542353,
+      "custo": 35.51202942804976,
+      "preco_entrada": 0.001554,
+      "preco_atual": 0.001554,
+      "preco_max": 0.001554,
+      "stop": -12.0,
+      "liq_entrada": 101236.38,
+      "entrada_ts": 1798692928.7289572,
+      "falhas": 0
+    }
+  },
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1489,7 +1503,8 @@
     "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798160454.121171,
     "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798491654.2136488,
     "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798551934.2588747,
-    "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798593925.769415
+    "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798593925.769415,
+    "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798692928.7289584
   },
   "ultimo_simbolo": {
     "dope": 1793787630.6478314,
@@ -1546,7 +1561,8 @@
     "skynet": 1798057234.107162,
     "pilly": 1798160454.1211712,
     "meowzilla": 1798491654.2136495,
-    "2027": 1798551934.2588751
+    "2027": 1798551934.2588751,
+    "ainn": 1798692928.728959
   },
   "dia": "2026-12-31",
   "valor_inicio_dia": 710.2405885609952,
