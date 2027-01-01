@@ -1,7 +1,21 @@
 {
   "versao": 2,
-  "caixa": 703.3023236225762,
-  "posicoes": {},
+  "caixa": 668.1372074414473,
+  "posicoes": {
+    "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
+      "simbolo": "Max",
+      "url": "https://dexscreener.com/solana/3muadn4xzimwhbuj3ehebrzpukupampf14sk1zwzdjoj",
+      "qtd": 10521.13599958785,
+      "custo": 35.16511618112881,
+      "preco_entrada": 0.003292,
+      "preco_atual": 0.003292,
+      "preco_max": 0.003292,
+      "stop": -12.0,
+      "liq_entrada": 165594.68,
+      "entrada_ts": 1798764328.7331567,
+      "falhas": 0
+    }
+  },
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1513,7 +1527,7 @@
     "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798160454.121171,
     "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798491654.2136488,
     "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798551934.2588747,
-    "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798593925.769415,
+    "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798764328.7331579,
     "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798692928.7289584
   },
   "ultimo_simbolo": {
@@ -1546,7 +1560,7 @@
     "high": 1793832326.2566934,
     "stank": 1794030627.4435694,
     "nobushiba": 1794464724.668228,
-    "max": 1798593925.7694151,
+    "max": 1798764328.7331586,
     "paws": 1794571248.1822875,
     "macca": 1794654629.2223012,
     "rocco": 1794802528.2511404,
