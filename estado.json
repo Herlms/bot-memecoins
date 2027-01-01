@@ -1,7 +1,21 @@
 {
   "versao": 2,
-  "caixa": 702.496421371291,
-  "posicoes": {},
+  "caixa": 667.3716003027265,
+  "posicoes": {
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
+      "simbolo": "SOLC",
+      "url": "https://dexscreener.com/solana/3eezxpgc5z3ezx1ymqmxyeko96hohke8dxpnqaq9qntc",
+      "qtd": 16974.75492298911,
+      "custo": 35.12482106856455,
+      "preco_entrada": 0.002038,
+      "preco_atual": 0.002038,
+      "preco_max": 0.002038,
+      "stop": -12.0,
+      "liq_entrada": 139654.97,
+      "entrada_ts": 1798812628.6652067,
+      "falhas": 0
+    }
+  },
   "fechados": [
     {
       "data_saida": "2026-10-24T05:40:27",
@@ -1520,7 +1534,7 @@
     "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797416135.631987,
     "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797504335.7717602,
     "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797647726.7611601,
-    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798693252.4734426,
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 1798812628.665208,
     "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798057234.1071613,
     "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798160454.121171,
     "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798491654.2136488,
@@ -1579,7 +1593,7 @@
     "two": 1798019432.1345556,
     "brok": 1797504335.7717607,
     "laura": 1797647726.7611616,
-    "solc": 1798693252.4734435,
+    "solc": 1798812628.6652086,
     "skynet": 1798057234.107162,
     "pilly": 1798160454.1211712,
     "meowzilla": 1798491654.2136495,

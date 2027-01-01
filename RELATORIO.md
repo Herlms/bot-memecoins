@@ -1,10 +1,10 @@
 # Relatório da simulação — v2
 
-Atualizado: 2027-01-01 14:05 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2027-01-01 14:10 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $702.50** (-29.75% vs $1000)
+**Valor da carteira: $701.97** (-29.80% vs $1000)
 
-Caixa: $702.50 · Posições abertas: 0
+Caixa: $667.37 · Posições abertas: 1
 
 Trades fechados: 122 · Ganhadores: 32 (26%)
 
@@ -27,3 +27,6 @@ Saídas: stop protegido: 24, trailing stop: 19, stop loss: 64, estagnado: 11, ta
 - 2026-12-24T09:30:44 · SOLC · +0.8% · stop protegido
 - 2026-12-23T22:05:26 · SKYNET · -39.2% · stop loss
 
+## Posições abertas
+
+- SOLC +0.0% (custo $35.12, stop -12%)
