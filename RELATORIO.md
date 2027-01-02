@@ -1,6 +1,6 @@
 # Relatório da simulação — v2
 
-Atualizado: 2027-01-02 03:30 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2027-01-02 03:35 (UTC) · Início: 2026-10-23T21:40:26
 
 **Valor da carteira: $691.83** (-30.82% vs $1000)
 
