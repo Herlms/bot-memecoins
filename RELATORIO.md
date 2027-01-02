@@ -1,10 +1,10 @@
 # Relatório da simulação — v2
 
-Atualizado: 2027-01-02 07:20 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2027-01-02 07:25 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $691.83** (-30.82% vs $1000)
+**Valor da carteira: $691.30** (-30.87% vs $1000)
 
-Caixa: $691.83 · Posições abertas: 0
+Caixa: $657.24 · Posições abertas: 1
 
 Trades fechados: 124 · Ganhadores: 32 (26%)
 
@@ -27,3 +27,6 @@ Saídas: stop protegido: 24, trailing stop: 19, stop loss: 66, estagnado: 11, ta
 - 2026-12-28T22:25:37 · MEOWZILLA · -15.8% · stop loss
 - 2026-12-25T04:05:26 · Pilly · -16.4% · stop loss
 
+## Posições abertas
+
+- AINN +0.0% (custo $34.59, stop -12%)
