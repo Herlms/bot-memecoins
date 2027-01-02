@@ -1,8 +1,8 @@
 # Relatório da simulação — v2
 
-Atualizado: 2027-01-02 07:45 (UTC) · Início: 2026-10-23T21:40:26
+Atualizado: 2027-01-02 07:50 (UTC) · Início: 2026-10-23T21:40:26
 
-**Valor da carteira: $698.43** (-30.16% vs $1000)
+**Valor da carteira: $698.68** (-30.13% vs $1000)
 
 Caixa: $657.24 · Posições abertas: 1
 
@@ -29,4 +29,4 @@ Saídas: stop protegido: 24, trailing stop: 19, stop loss: 66, estagnado: 11, ta
 
 ## Posições abertas
 
-- AINN +20.9% (custo $34.59, stop +4%)
+- AINN +21.7% (custo $34.59, stop +4%)
